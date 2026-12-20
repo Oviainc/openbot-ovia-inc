@@ -1,3 +1,49 @@
+![Ovia Inc — the OpenBot banner, from the upstream repository](docs/assets/readme/openbot-header-light.svg)
+
+# Ovia Inc — OpenBot fork
+
+**Fork note.** This repository is a fork of [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot), held in the Ovia Inc collection for the agent operations lane. Upstream credit stays with CopilotKit and the OpenBot contributors. Licence: the OpenBot application template is MIT, preserved from upstream; the CopilotKit Intelligence backend the template runs on is separately licensed by CopilotKit, free for local personal use and evaluation, and paid for production use.
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+## What this is
+
+OpenBot is a modular, self-hostable workspace for AI coworkers, from CopilotKit, the creators of AG-UI. The coworkers browse websites and operate applications, execute terminal commands and manage files, retain memory across conversations, learn and reuse skills, and run scheduled and event-triggered tasks, requesting human approval before sensitive actions. Tools connect through MCP, the models are the operator's choice, and agents already built on the major agent frameworks connect through AG-UI. The workspace runs on a laptop through the desktop app, or on Kubernetes for shared use, with web, desktop, mobile and chat frontends reaching the same backend.
+
+## Story
+
+The pattern this fork records is the self-hosted coworker pattern: agent capability that runs on infrastructure the operator owns, with sign-in, tool permissions, action policies, approvals and audit enforced at the API rather than assumed. That is the shape OVIA builds toward in managed agent operations, where the value sits in configuration, governance and day-to-day operation rather than in renting a closed platform. We forked CopilotKit/OpenBot on Dec 20, 2026 to hold the design in the collection at the point where it passed 16,000 stars, and to study it against the agent systems we run. The fork claims nothing beyond curation and the evaluation recorded in our notes: the template is CopilotKit's work under MIT, and the Intelligence backend stays CopilotKit's under its own licence wherever it runs.
+
+## What we hold it for
+
+- The workspace design: one backend, many frontends, built-in Bots beside agents the operator already runs, all sharing one workspace.
+- The governance design: sign-in, tool permissions, action policies, human approval and audit enforced at the API.
+- The integration pattern: MCP for tools, AG-UI for agents, pluggable computers and vaults, so each layer can be swapped without rebuilding the rest.
+- An evaluation base for self-hosted coworker deployments, with the CopilotKit Intelligence licence named as a rented layer to price before any production use.
+
+## Version française — section Ovia
+
+**Note de fork.** Ce dépôt est un fork de [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot), conservé dans la collection Ovia Inc pour le volet des opérations d'agents. Le crédit en amont revient à CopilotKit et aux contributeurs d'OpenBot. Licence : le modèle d'application OpenBot est sous licence MIT, préservée depuis le dépôt en amont; le backend CopilotKit Intelligence sur lequel le modèle repose est sous licence distincte de CopilotKit, gratuite pour un usage personnel local et pour l'évaluation, et payante pour un usage en production.
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
+
+**Ce que c'est.** OpenBot est un espace de travail modulaire et auto-hébergeable pour des collègues IA, créé par CopilotKit, à l'origine du protocole AG-UI. Les collègues naviguent sur des sites, utilisent des applications, exécutent des commandes et gèrent des fichiers, gardent une mémoire d'une conversation à l'autre, apprennent et réutilisent des compétences, et exécutent des tâches planifiées ou déclenchées par des événements, en demandant une approbation humaine avant les actions sensibles. Les outils se connectent par MCP, les modèles sont au choix de l'opérateur, et les agents déjà construits sur les principaux cadres d'agents se connectent par AG-UI. L'espace tourne sur un portable ou sur Kubernetes, avec des interfaces web, de bureau, mobiles et de clavardage reliées au même backend.
+
+**Ce pour quoi nous le conservons.** Nous conservons OpenBot comme référence de conception pour les collègues IA auto-hébergés : un seul backend, la gouvernance appliquée à l'API (connexion, permissions d'outils, politiques d'action, approbation humaine et audit), et l'intégration par MCP et AG-UI. Le fork sert de base d'évaluation pour les déploiements de collègues auto-hébergés, la licence CopilotKit Intelligence étant nommée comme couche louée à chiffrer avant tout usage en production.
+
+## Versión en español — sección Ovia
+
+**Nota de fork.** Este repositorio es un fork de [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot), conservado en la colección de Ovia Inc para el área de operaciones de agentes. El crédito original corresponde a CopilotKit y a los colaboradores de OpenBot. Licencia: la plantilla de aplicación de OpenBot está bajo la licencia MIT, preservada desde el repositorio original; el backend CopilotKit Intelligence sobre el que funciona la plantilla tiene una licencia separada de CopilotKit, gratuita para uso personal local y para evaluación, y de pago para uso en producción.
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, protegen y duran, todo gestionado de principio a fin.
+
+**Qué es.** OpenBot es un espacio de trabajo modular y autoalojable para compañeros de IA, creado por CopilotKit, el origen del protocolo AG-UI. Los compañeros navegan sitios web y operan aplicaciones, ejecutan comandos de terminal y gestionan archivos, conservan memoria entre conversaciones, aprenden y reutilizan habilidades, y ejecutan tareas programadas o activadas por eventos, solicitando aprobación humana antes de las acciones sensibles. Las herramientas se conectan mediante MCP, los modelos son elección del operador, y los agentes ya construidos con los principales marcos de agentes se conectan mediante AG-UI. El espacio funciona en un portátil o en Kubernetes, con interfaces web, de escritorio, móviles y de chat conectadas al mismo backend.
+
+**Para qué lo conservamos.** Conservamos OpenBot como referencia de diseño para compañeros de IA autoalojados: un solo backend, la gobernanza aplicada en la API (inicio de sesión, permisos de herramientas, políticas de acción, aprobación humana y auditoría), y la integración mediante MCP y AG-UI. El fork sirve como base de evaluación para despliegues autoalojados, con la licencia de CopilotKit Intelligence nombrada como capa alquilada que hay que presupuestar antes de cualquier uso en producción.
+
+---
+
+The upstream README follows, unchanged.
 <div align="center">
 
 <h1>
